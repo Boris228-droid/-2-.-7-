@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beauty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <ul class="topbar_list">
+      <li><a href="#">Доставка</a></li>
+      <li><a href="#">Оплата</a></li>
+      <li><a href="#">Отзывы</a></li>
+      <li><a href="#">Вопрос - ответ</a></li>
+      <li><a href="#">Контакты</a></li>
+    </ul>
+  </div>
+
+  <header class="header">
+    <div class="container header_inner">
+      <a href="#" class="logo"> <img src="logo.png" alt="Логотип" class="logo_img">
+        <span class="logo_text">BEAUTY</span>
+      </a>
+      <form class="search">
+        <button type="submit" class="search_btn">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#999" stroke-width="1.5">
+            <circle cx="7.5" cy="7.5" r="6"/><path d="M12 12l5 5"/>
+          </svg>
+        </button>
+        <input type="text" class="search_input" placeholder="Поиск по сайту">
+      </form>
+      <a href="tel:+78121234567" class="header_phone">8 (812) 123-45-67</a>
+      <button class="btn btn-outline btn-dark">Обратный звонок</button>
+    </div>
+  </header>
+  
+  <nav class="nav">
+    <ul class="nav_list">
+      <li><a href="#">Парикмахерская</a></li>
+      <li><a href="#">Барбершоп</a></li>
+      <li><a href="#">Маникюр</a></li>
+      <li><a href="#">Педикюр</a></li>
+      <li><a href="#">Массаж</a></li>
+      <li><a href="#">Мебель</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="container hero_inner">
+      <div class="hero_text">
+        <h1 class="hero_title">Супер кресло</h1>
+        <p class="hero_desc">Текст акции всегда отражает суть, а не просто болтовню, поэтому внимательнее</p>
+        <a href="#" class="btn btn-outline btn-white">Подробнее</a>
+      </div>
+      <div class="herocircle herocircle-big"></div>
+      <div class="herocircle herocircle-small"></div>
+      <img src="Rectangle2.png" alt="Супер кресло" class="hero_img">
+    </div>
+  </section>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2 class="section_title">Специальные предложения</h2>
+        <div class="cards">
+          <div class="card">
+            <img src="Rectangle4.png" alt="" class="card_img">
+            <p class="card_name">Парикмахерское кресло «Норм» гидравлическое</p>
+            <p class="card_price">9 900 ₽</p>
+            <button class="btn btn-pink">Купить</button>
+          </div>
+          <div class="card">
+            <img src="Rectangle4.png" alt="" class="card_img">
+            <p class="card_name">Парикмахерское кресло «Норм» гидравлическое</p>
+            <p class="card_price">9 900 ₽</p>
+            <button class="btn btn-pink">Купить</button>
+          </div>
+          <div class="card">
+            <img src="Rectangle4.png" alt="" class="card_img">
+            <p class="card_name">Парикмахерское кресло «Норм» гидравлическое</p>
+            <p class="card_price">9 900 ₽</p>
+            <button class="btn btn-pink">Купить</button>
+          </div>
+          <div class="card">
+            <img src="Rectangle4.png" alt="" class="card_img">
+            <p class="card_name">Парикмахерское кресло «Норм» гидравлическое</p>
+            <p class="card_price">9 900 ₽</p>
+            <button class="btn btn-pink">Купить</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo">
+      <div class="container promo_inner">
+        <div class="promo_item">
+          <div class="promo_content">
+            <h3 class="promo_title">Получайте бонусы и подарки</h3>
+            <p class="promo_text">Каждый месяц разыгрываем<br>10 000 рублей для наших клиентов</p>
+            <input type="email" class="promo_input" placeholder="Введите e-mail">
+          </div>
+          <svg class="promo_icon" width="118" height="90" viewBox="0 0 118 90" fill="none" stroke="#fa8ead" stroke-width="7" stroke-linejoin="round">
+            <rect x="4" y="4" width="110" height="82" rx="8"/>
+            <path d="M8 10l51 40 51-40M8 80l36-36M110 80L74 44"/>
+          </svg>
+        </div>
+        <div class="promo_item">
+          <div class="promo_content">
+            <h3 class="promo_title">Заходите к нам</h3>
+            <p class="promo_text">Более 300 магазинов<br>по всей России</p>
+            <a href="#" class="btn btn-outline btn-white promo_btn">Карта магазинов</a>
+          </div>
+          <svg class="promo_icon" width="158" height="78" viewBox="0 0 158 78" fill="#fa8ead">
+            <path d="M0 0h72v62H0z"/>
+            <path d="M82 0h14l16 18h-30z"/>
+            <path d="M82 22h58a18 18 0 0 1 18 18v22H82z"/>
+            <circle cx="28" cy="64" r="14" fill="#f23c6d"/><circle cx="28" cy="64" r="10"/>
+            <circle cx="122" cy="64" r="14" fill="#f23c6d"/><circle cx="122" cy="64" r="10"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="brands">
+      <div class="container brands_grid">
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+        <div class="brands_item"><img src="image.png" alt="impuls"></div>
+      </div>
+    </div>
+
+    <section class="section section-last">
+      <div class="container">
+        <h2 class="section_title">Вы недавно смотрели</h2>
+        <div class="cards">
+          <div class="card">
+            <img src="Rectangle4.png" alt="" class="card_img">
+            <p class="card_name">Парикмахерское кресло «Норм» гидравлическое</p>
+            <p class="card_price">9 900 ₽</p>
+            <button class="btn btn-pink">Купить</button>
+          </div>
+
+          <div class="card">
+            <img src="Rectangle4.png" alt="" class="card_img">
+            <p class="card_name">Парикмахерское кресло «Норм» гидравлическое</p>
+            <p class="card_price">9 900 ₽</p>
+            <button class="btn btn-pink">Купить</button>
+          </div>
+
+          <div class="card">
+            <img src="Rectangle4.png" alt="" class="card_img">
+            <p class="card_name">Парикмахерское кресло «Норм» гидравлическое</p>
+            <p class="card_price">9 900 ₽</p>
+            <button class="btn btn-pink">Купить</button>
+          </div>
+          
+          <div class="card">
+            <img src="Rectangle4.png" alt="" class="card_img">
+            <p class="card_name">Парикмахерское кресло «Норм» гидравлическое</p>
+            <p class="card_price">9 900 ₽</p>
+            <button class="btn btn-pink">Купить</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer_cols">
+      <div class="footer_col">
+        <h3 class="footer_title">Популярные категории</h3>
+        <ul class="footer_list">
+          <li><a href="#">Насадки</a></li>
+          <li><a href="#">Инструменты</a></li>
+          <li><a href="#">Гель-лаки</a></li>
+          <li><a href="#">Дизайн</a></li>
+          <li><a href="#">Наращивание</a></li>
+          <li><a href="#">Оборудование</a></li>
+        </ul>
+      </div>
+
+      <div class="footer_col">
+        <h3 class="footer_title">Популярные категории</h3>
+        <ul class="footer_list">
+          <li><a href="#">Насадки</a></li>
+          <li><a href="#">Инструменты</a></li>
+          <li><a href="#">Гель-лаки</a></li>
+          <li><a href="#">Дизайн</a></li>
+          <li><a href="#">Наращивание</a></li>
+          <li><a href="#">Оборудование</a></li>
+        </ul>
+      </div>
+
+      <div class="footer_col">
+        <h3 class="footer_title">Популярные категории</h3>
+        <ul class="footer_list">
+          <li><a href="#">Насадки</a></li>
+          <li><a href="#">Инструменты</a></li>
+          <li><a href="#">Гель-лаки</a></li>
+          <li><a href="#">Дизайн</a></li>
+          <li><a href="#">Наращивание</a></li>
+          <li><a href="#">Оборудование</a></li>
+        </ul>
+      </div>
+
+      <div class="footer_col">
+        <h3 class="footer_title">Популярные категории</h3>
+        <ul class="footer_list">
+          <li><a href="#">Насадки</a></li>
+          <li><a href="#">Инструменты</a></li>
+          <li><a href="#">Гель-лаки</a></li>
+          <li><a href="#">Дизайн</a></li>
+          <li><a href="#">Наращивание</a></li>
+          <li><a href="#">Оборудование</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer_contacts">
+      <div class="container footer_contacts-inner">
+        <ul class="social">
+          <li><a href="#" class="social_link"><img src="Vector.png" alt="YouTube"></a></li>
+          <li><a href="#" class="social_link"><img src="Group.png" alt="ВКонтакте"></a></li>
+          <li><a href="#" class="social_link"><img src="facebook-logo.png" alt="Facebook"></a></li>
+          <li><a href="#" class="social_link"><img src="instagram.png" alt="Instagram"></a></li>
+        </ul>
+        <address class="footer_address">198555, Невский пр. 140, офис 140</address>
+        <a href="tel:+78121234567" class="footer_phone">8 (812) 123-45-67</a>
+        <button class="btn btn-outline btn-dark">Обратный звонок</button>
+      </div>
+    </div>
+
+    <div class="footer_bottom">
+      <div class="container footer_bottom-inner">
+        <p>Лучший магазин &copy; 2019 Все права защищены. Интернет-магазин оборудования для салонов красоты</p>
+        <a href="#">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
